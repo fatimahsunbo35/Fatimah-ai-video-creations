@@ -34,3 +34,10 @@ Contact
 I am open to freelance projects, collaborations and creative opportunities.
 
 Thank you for visiting my portfolio!
+
+## My Video Portfolio
+
+Explore my AI video creation, AI UGC, product advertisements and video editing projects.
+
+[VIEW MY VIDEO PORTFOLIO](https://drive.google.com/drive/folders/1-OAIVIQW6SSdUo7OJ4Fj6pYabUqIi-Qr)
+
