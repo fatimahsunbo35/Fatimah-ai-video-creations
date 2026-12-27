@@ -1,2 +1,36 @@
 # Fatimah-ai-video-creations
-A portfolio of AI-generated videos, AI UGC content, video editing, motion graphics and creative digital projects. Showcasing AI-powered visual storytelling and creative experiments.
+Fatimah Salahudeen
+
+AI Video Creator | AI UGC Creator | Video Editor
+
+Welcome to my creative portfolio!
+
+I am an AI Video Creator, AI UGC Creator and Video Editor passionate about creating engaging visual content using artificial intelligence and creative technologies.
+
+My Services
+
+- AI Video Creation
+- AI UGC Video Creation
+- AI Product Advertisements
+- AI Spokesperson Videos
+- Video Editing and Post-Production
+- Motion Graphics
+- Social Media Video Content
+
+Industries I Create For
+
+Beauty, Skincare, Fashion, Travel, Food and Drinks, Lifestyle and Technology.
+
+My Creative Tools
+
+AI video generation tools, AI avatars, creative editing tools and other emerging AI technologies.
+
+My Portfolio
+
+This repository showcases my creative projects, video samples and experiments in AI-powered content creation.
+
+Contact
+
+I am open to freelance projects, collaborations and creative opportunities.
+
+Thank you for visiting my portfolio!
