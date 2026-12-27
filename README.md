@@ -34,7 +34,9 @@ Contact
 I am open to freelance projects, collaborations and creative opportunities.
 
 
-📧 **Email:** [fatimahsalahudeen40@gmail.com](mailto:fatimahsalahudeen40@gmail.com)
+📧 **Email:** [fatimahsalahudeen40@gmail.com](mailto:fatimahsalahudeen40@gmail.com)  
+
+
 Thank you for visiting my portfolio!
 
 ## My Video Portfolio
